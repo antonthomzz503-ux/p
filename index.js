@@ -14,11 +14,11 @@ const args = [
 
     "-stream_loop", "-1",
     "-re",
-    "-i", "video.mp4",
+    "-i", "videi.mp4",
 
     "-stream_loop", "-1",
     "-re",
-    "-i", "audio.mp3",
+    "-i", "audi.mp3",
 
     "-map", "0:v:0",
     "-map", "1:a:0",
